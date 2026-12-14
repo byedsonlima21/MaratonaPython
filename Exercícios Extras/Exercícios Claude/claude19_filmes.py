@@ -1,4 +1,4 @@
-class Filmes:
+class Filme:
     def __init__(self, nome, ano, nota):
         self.nome = nome
         self.ano = ano
@@ -8,8 +8,8 @@ class Filmes:
         return f'{self.nome} ({self.ano}) - {self.nota}'
 
 
-filme1 = Filmes('Matrix', 1999, 8.7)
-filme2 = Filmes('Parasita', 2019, 8.5)
+filme1 = Filme('Matrix', 1999, 8.7)
+filme2 = Filme('Parasita', 2019, 8.5)
 
 print(filme1)
 print(filme2)
