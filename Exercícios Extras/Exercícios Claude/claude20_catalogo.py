@@ -27,17 +27,31 @@ class Catalogo:
 
     def __str__(self):
         return (f'Melhor filme: {self.maior_nota()}\n'
-                f'Media das notas: {self.media_das_notas()}\n'
+                f'Media das notas: {self.media_das_notas():.2f}\n'
                 f'Depois de 2010: {self.recentes()}\n')
 
 
 filme1 = Filme('Matrix', 1999, 8.7)
 filme2 = Filme('Parasita', 2019, 8.5)
 filme3 = Filme('Interestelar', 2014, 8.6)
+filme4 = Filme('O Poderoso Chefão', 1972, 9.2)
+filme5 = Filme('Cidade de Deus', 2002, 8.6)
+filme6 = Filme('A Origem', 2010, 8.8)
+filme7 = Filme('O Senhor dos Anéis: O Retorno do Rei', 2003, 9.0)
+filme8 = Filme('Clube da Luta', 1999, 8.8)
+filme9 = Filme('Pulp Fiction: Tempo de Violência', 1994, 8.9)
+filme10 = Filme('A Viagem de Chihiro', 2001, 8.6)
 
 catalogo = Catalogo()
 catalogo.adc_filme(filme1)
 catalogo.adc_filme(filme2)
 catalogo.adc_filme(filme3)
+catalogo.adc_filme(filme4)
+catalogo.adc_filme(filme5)
+catalogo.adc_filme(filme6)
+catalogo.adc_filme(filme7)
+catalogo.adc_filme(filme8)
+catalogo.adc_filme(filme9)
+catalogo.adc_filme(filme10)
 
 print(catalogo)
