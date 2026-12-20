@@ -17,7 +17,7 @@ class Turma:
         return (f'Melhor aluno: {melhor.nome} ({melhor.media():.1f})\n'
                 f'Média da turma: {self.media_geral():.1f}')
 
-class Alunos:
+class Aluno:
     def __init__(self, nome, notas):
         self.nome = nome
         self.notas = notas
@@ -27,9 +27,9 @@ class Alunos:
         return sum(self.notas) / len(self.notas)
 
 
-a1 = Alunos('Ana', [8, 6, 10])
-a2 = Alunos('Bruno', [5, 7, 6])
-a3 = Alunos('Carla', [9, 9, 8])
+a1 = Aluno('Ana', [8, 6, 10])
+a2 = Aluno('Bruno', [5, 7, 6])
+a3 = Aluno('Carla', [9, 9, 8])
 
 turma = Turma()
 turma.adiciona_aluno(a1)
