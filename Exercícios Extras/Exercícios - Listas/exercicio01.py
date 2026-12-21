@@ -22,12 +22,10 @@ perguntas = [
 contador = 0
 for i in perguntas:
 
-    print(i['Pergunta'])
-
-    print(f'Opções: ', end='\n')
-    for opcao in i['Opções']:
-        print(opcao, end=' ')
-
+    print(f'Pergunta: {i['Pergunta']}')
+    print(f'\nOpções: ', end='\n')
+    for num, opcao in enumerate(i['Opções']):
+        print(f'{num + 1}) {opcao}')
     resposta = str(input('\nResposta: '))
 
     sleep(0.7)
