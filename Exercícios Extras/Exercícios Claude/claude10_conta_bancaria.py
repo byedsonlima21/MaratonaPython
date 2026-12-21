@@ -1,9 +1,14 @@
 from rich import print
 
 class Conta:
-    def __init__(self, numero, saldo=0):
+    def __init__(self, nome, numero, saldo=0):
+        self._nome = nome
         self.numero = numero
         self._saldo = saldo if saldo >= 0 else 0
+
+    @property
+    def nome(self):
+        return self._nome.title().strip()
 
     @property
     def saldo(self):
@@ -26,10 +31,10 @@ class Conta:
             return f'Saldo: R$ {self._saldo:.2f}'
 
     def __str__(self):
-        return (f'N° da conta: {self.numero}\n'
+        return (f'Nome: {self.nome}\nN° da conta: {self.numero}\n'
                 f'Saldo: R$ {self._saldo:.2f}\n')
 
-c1 = Conta(1235, 100)
+c1 = Conta('edson', 1235, 100)
 print(c1.depositar(150))
 print(c1.sacar(200))
 print(c1.sacar(500))
