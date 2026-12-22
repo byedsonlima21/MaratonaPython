@@ -1,16 +1,14 @@
-#a = sorted([1, 2, 3, 9, 7])
-#b = sorted(['Edson', 'José', 'Marcos', 'Antonio', 'Marcelo'])
+from collections import defaultdict
+import json
 
 
-#for i, j in zip(a, b):
-#    print(i, j)
+with open('nomes.txt', 'r') as arquivo:
+    nomes = [n.strip() for n in arquivo.readlines()]
 
+nomes_organizados = defaultdict(list)
 
-nomes = ['Edson', 'José', 'Marcos', 'Antonio', 'Marcelo']
-notas = [7.5, 6.8, 9.7, 7, 6.9]
-agrupamento = dict()
+for nome in nomes:
+    inicial = nome[0]
+    nomes_organizados[inicial].append(nome)
 
-for nome, nota in zip(nomes, notas):
-    agrupamento[nome] = nota
-
-print(agrupamento)
+print(json.dumps(nomes_organizados, indent=2))
