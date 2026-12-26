@@ -17,7 +17,8 @@ def caixa(entrada):
     mais_lucrativo = max(lista, key= lista.get)
 
     for k, v in lista.items():
-        resultado += f'{k.title()}: R$ {v:.2f} em {contagem[k]} vendas (média: R$ {v/contagem[k]:.2f})\n'
+        resultado += (f'{k.title()}: R$ {v:.2f} em {contagem[k]} vendas (média: R$ {v/contagem[k]:.2f})\n'
+                      f'Maior faturamento: {mais_lucrativo}')
 
 
     return resultado
